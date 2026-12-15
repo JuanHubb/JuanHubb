@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 260" width="1000" height="260" role="img" aria-labelledby="title desc">
+  <title id="title">Hong Ju Han · Full-Stack Developer</title>
+  <desc id="desc">A lighthouse shines across a violet bay at dusk.</desc>
+  <defs>
+    <clipPath id="frame"><rect width="1000" height="260" rx="20"/></clipPath>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#151739"/><stop offset=".46" stop-color="#523e95"/>
+      <stop offset=".75" stop-color="#c178bc"/><stop offset="1" stop-color="#ffb48d"/>
+    </linearGradient>
+    <linearGradient id="sea" x2="0" y2="1">
+      <stop stop-color="#aa78ba"/><stop offset=".3" stop-color="#6550a2"/><stop offset="1" stop-color="#24224d"/>
+    </linearGradient>
+    <linearGradient id="shade">
+      <stop stop-color="#10132f"/><stop offset=".36" stop-color="#16163b"/>
+      <stop offset=".55" stop-color="#241f54" stop-opacity=".54"/><stop offset=".78" stop-color="#341e60" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="beam">
+      <stop stop-color="#ffeba0" stop-opacity="0"/><stop offset="1" stop-color="#fff7b7" stop-opacity=".9"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop stop-color="#ffdc92"/><stop offset="1" stop-color="#f9b585" stop-opacity="0"/>
+    </radialGradient>
+    <path id="pine" d="M0 0l-5 13h3l-6 11h4l-7 12h9v6h4v-6h9L4 24h4L2 13h3Z"/>
+    <path id="star" d="M0-6 1.3-1.3 6 0 1.3 1.3 0 6-1.3 1.3-6 0-1.3-1.3Z"/>
+  </defs>
+  <g clip-path="url(#frame)">
+    <path fill="url(#sky)" d="M0 0h1000v190H0z"/>
+    <circle cx="703" cy="177" r="145" fill="url(#glow)" opacity=".6"/>
+    <path fill="#ffb4b2" opacity=".46" d="M512 137h96l16 3h-91zm117 13h125l-34 3h-98zm231-49h84l-21 3h-72zm53 12h126v5H883z"/>
+    <path fill="#7951a1" d="m300 110 124-20 73 46 52-13 83 36 22-9 35 13 42-2 70-40 83 17 116-50v100H300z"/>
+    <path fill="#483983" d="m340 139 186-1 68 24 33 2 50 19h71l55-27 85 4 73-42 39 5v67H340z"/>
+    <path fill="#2f286a" d="M362 121l143 37 25-1 35 15 52 6 38 12H362zm484 60 63-17 91-31v58H846z"/>
+    <path fill="url(#sea)" d="M0 185h1000v75H0z"/>
+    <g fill="none" stroke-linecap="round">
+      <path stroke="#ffc7b8" stroke-width="2" d="M656 186h84m-71 5h47m9 0h12m-60 5h33m-22 6h37m-61 7h24m10 0h14m-32 7h32m-21 9h10"/>
+      <path stroke="#d9a7f8" opacity=".68" stroke-width="2" d="M525 193h36m43-3h30m-74 12h33m32 5h22m98-12h14m-47 20h24m-102 5h14m-87 10h56m140 3h45m-127 7h27m-61 7h17m39-3h25m193-20h50m-20 15h48"/>
+      <path stroke="#443883" stroke-width="3" d="M568 198h46m-83 16h75m117-14h89m-32 32h48m-206 0h43m212-7h86m-231-3h73m-210 21h75"/>
+    </g>
+    <path fill="url(#shade)" d="M0 0h1000v260H0z"/>
+    <g fill="#fff5d7">
+      <use href="#star" x="549" y="57"/><use href="#star" x="730" y="30"/><use href="#star" x="925" y="72"/>
+      <use href="#star" transform="translate(476 144) scale(.7)"/><use href="#star" transform="translate(341 41) scale(.65)"/>
+      <path d="M655 31a21 21 0 1 0 23 30 23 23 0 0 1-23-30Z"/>
+      <path stroke="#f1e4ff" stroke-linecap="round" stroke-width="2.6" d="M44 31h.1M165 24h.1M412 76h.1M463 34h.1M517 104h.1M579 25h.1M611 76h.1M714 81h.1M766 57h.1M776 16h.1M888 25h.1M967 48h.1M958 91h.1M441 196h.1M299 217h.1M85 231h.1M684 22h.1M595 120h.1"/>
+    </g>
+    <!-- Sailing boat -->
+    <path fill="#1c194a" d="M602 193h38l-7 7h-22zM620 157h2v39h-2z"/>
+    <path fill="#ffe3c2" d="m618 162-15 28h15z"/><path fill="#dfa1c4" d="m624 167 12 23h-12z"/>
+    <path stroke="#d6a4f0" stroke-width="2" d="M596 201h42m-23 4h17"/>
+    <!-- Headland -->
+    <g fill="#1c1948">
+      <use href="#pine" transform="translate(907 111) scale(1.3)"/><use href="#pine" x="926" y="125"/>
+      <use href="#pine" transform="translate(952 94) scale(1.8)"/><use href="#pine" x="971" y="117"/>
+      <use href="#pine" transform="translate(993 79) scale(2.1)"/><use href="#pine" x="795" y="131"/>
+      <path d="M710 203l27-7 15-19 29-8 18-13 78-4 31 5 92-15v69l-55-2-23 7-63-6-29 3-43-7z"/>
+    </g>
+    <path fill="#54408a" d="m711 203 26-7 15-19 29-8 18-13 74-4-60 7-20 22-18 3-14 14-11-2-9 6zm107 7 10-20 24-8-11 11-2 9z"/>
+    <path fill="#b06caa" d="m737 196 15-19 29-8 18-13 35-1-31 5-20 13-27 7z"/>
+    <!-- Lighthouse and keeper's cottage -->
+    <path fill="#17143d" d="m846 135 15-16h22l15 16v21h-52z"/>
+    <path fill="#ef91a0" d="m844 133 17-17h23l15 17z"/><path fill="#fff0ce" d="m844 134 17-15 13 15v21h-30z"/>
+    <path fill="#784779" d="M858 140h7v15h-7z"/><path fill="#ffcc89" d="M880 139h4v7h-4zm8 0h4v7h-4z"/>
+    <path fill="#fff0db" d="M824 84h21l9 73h-40z"/>
+    <path fill="#f57079" d="M822 98h25l2 16h-29zm-4 32h33l2 16h-37z"/>
+    <path fill="#4b286b" opacity=".52" d="M836 85h9l9 72h-14z"/>
+    <path fill="#211741" d="M811 156h46v5h-46zm6-76h35l-6 8h-23zm4-16h27v17h-27zm-5 0 18-12 19 12zM833 45h2v12h-2zm-5 74h4v7h-4zm0-28h4v5h-4z"/>
+    <circle fill="url(#glow)" cx="831" cy="73" r="44"/>
+    <path fill="url(#beam)" d="M530 85 832 67v11l-302 74Z"/>
+    <path fill="#fff8c6" d="M824 67h6v11h-6zm8 0h7v11h-7zm9 0h4v11h-4z"/>
+    <g fill="#101232">
+      <path d="m419 260 70-26 62-6 36 18 55 14zm341 0 99-21 54-1 35-20 52-8v50z"/>
+      <use href="#pine" transform="translate(482 176) scale(1.65)"/><use href="#pine" x="504" y="193"/>
+      <use href="#pine" transform="translate(531 206) scale(.72)"/><use href="#pine" transform="translate(978 153) scale(1.9)"/>
+      <use href="#pine" transform="translate(945 183) scale(1.3)"/><use href="#pine" x="919" y="199"/>
+    </g>
+    <g font-family="Arial, Helvetica, sans-serif">
+      <text x="58" y="70" font-size="17" font-weight="700" letter-spacing="3" fill="#c5b6ff">@JUANHUBB</text>
+      <text x="54" y="143" font-size="67" font-weight="700" letter-spacing="-2.6" fill="#fffaff">Hong Ju Han</text>
+      <text x="58" y="188" font-size="25" font-weight="500" letter-spacing=".6" fill="#efeaff">Full-Stack Developer</text>
+    </g>
+  </g>
+</svg>

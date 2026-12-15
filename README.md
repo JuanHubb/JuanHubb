@@ -1,45 +1,62 @@
-<!-- ───────────────────────────── Hero ───────────────────────────── -->
-<p align="center">
-  <img width="100%" alt="Hong Ju Han — Full-Stack Developer" src="https://capsule-render.vercel.app/api?type=rounded&color=0:1E1B4B,55:4C1D95,100:7C3AED&height=200&section=header&text=Hong%20Ju%20Han&fontSize=60&fontColor=F5F3FF&fontAlignY=42&desc=Full-Stack%20Developer%20%C2%B7%20Backend%20Infrastructure&descSize=16&descAlignY=63&animation=fadeIn" />
-</p>
+<img width="100%" src="./assets/profile/harbor.svg" alt="Hong Ju Han · @JuanHubb · Full-Stack Developer" />
 
-<p align="center">
-  <img alt="Typing intro" src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=17&duration=2800&pause=1400&color=8B5CF6&center=true&vCenter=true&width=560&height=36&lines=Hello%2C+World%21+I%27m+JuanHubb;Building+robust+services+on+secure+architecture;Backend+Infrastructure+enthusiast;Photographer+off+the+clock" />
-</p>
+안녕하세요, **홍주한**입니다. 백엔드와 인프라를 중심으로 웹과 모바일 서비스를 만듭니다. 취미는 사진 촬영입니다.
 
-<p align="center">
-  <sub>Focused on launching robust web &amp; mobile services and building secure architectures.</sub>
-</p>
+한동대학교 CSE · 멋쟁이사자처럼 14기 운영진
 
-<p align="center">
-  <img alt="Profile views" src="https://api.visitorbadge.io/api/visitors?path=https%3A%2F%2Fgithub.com%2FJuanHubb&label=Profile%20views&labelColor=%2324292F&countColor=%237C3AED&style=flat-square" />
-  <img alt="Handong Global University" src="https://img.shields.io/badge/Handong_Global_University-CSE-7C3AED?style=flat-square&labelColor=24292F" />
-  <img alt="LIKELION 14th Manager" src="https://img.shields.io/badge/LIKELION-14th_Manager-7C3AED?style=flat-square&labelColor=24292F" />
-</p>
+## 팀 프로젝트
 
-<br />
+<table>
+  <tr>
+    <td align="center" width="84"><img width="60" src="./assets/profile/space-on.svg" alt="" /></td>
+    <td>
+      <strong><a href="https://github.com/LikeLionHGU/Nvidia_Back">Space On</a> · 공간 예약</strong> <a href="https://nvidia-front-dun.vercel.app/">데모&nbsp;↗</a><br />
+      여러 출발지의 중간 지점을 계산하고 반경 3km 내 공간과 예약 가능 시간을 조회하는 API를 만들었습니다.<br />
+      <code>Java</code> <code>Spring Boot</code> <code>MySQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="84"><img width="60" src="./assets/profile/bookgie.svg" alt="" /></td>
+    <td>
+      <strong><a href="https://github.com/LikeLionHGU/GiGGAL_Back">Bookgie</a> · 독서 기록과 서재 관리</strong><br />
+      책별로 메모를 저장하고 북마크한 책과 완독한 책을 구분해 조회하는 API를 만들었습니다.<br />
+      <code>Java</code> <code>Spring Boot</code> <code>MySQL</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="84"><img width="60" src="./assets/profile/scaield.svg" alt="" /></td>
+    <td>
+      <strong><a href="https://github.com/daahunii/Scaield">Scaield</a> · 웹 보안 진단 리포트</strong><br />
+      웹 진단 결과를 Gemini로 요약해 보안 보고서를 만드는 과정을 개선했습니다.<br />
+      <code>Python</code> <code>Flask</code> <code>Gemini</code>
+    </td>
+  </tr>
+</table>
 
-### About
+## 개인 프로젝트
 
-```java
-public final class HongJuHan implements Developer {
+<table>
+  <tr>
+    <td align="center" width="84"><img width="60" src="./assets/profile/crew.svg" alt="" /></td>
+    <td>
+      <strong><a href="https://github.com/JuanHubb/CrewSom">CrewSom</a> · 섬 탐험</strong> <a href="https://crew-som.vercel.app/">데모&nbsp;↗</a><br />
+      Flutter 앱 <a href="https://github.com/JuanHubb/CrewSo">CrewSo</a>를 3D 웹 게임으로 확장했습니다. 운동으로 모은 포인트로 다리를 놓아 섬을 잇습니다.<br />
+      <code>Three.js</code> <code>GSAP</code> <code>Flutter</code>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="84"><img width="60" src="./assets/profile/movie.svg" alt="" /></td>
+    <td>
+      <strong><a href="https://github.com/JuanHubb/MovieBOGGA">MovieBOGGA</a> · 영화</strong> <a href="https://movie-bogga.vercel.app/">데모&nbsp;↗</a><br />
+      영화진흥위원회의 일별 순위에 TMDB 예고편을 연결했습니다. 영화를 골라 별점과 리뷰를 남길 수 있습니다.<br />
+      <code>React</code> <code>Vite</code> <code>TMDB</code>
+    </td>
+  </tr>
+</table>
 
-    String role      = "Full-Stack Developer";
-    String education = "Computer Science & Engineering @ Handong Global University";
-    String focus     = "Backend Infrastructure · Secure Architecture";
-    String activity  = "14th Generation Manager @ LIKELION";
-    String hobby     = "Photography";
-
-    @Override
-    public String mission() {
-        return "Launch robust web & mobile services on architecture built to stay secure.";
-    }
-}
-```
-
-<br />
-
-### Tech Stack
+<details>
+  <summary><strong>기술 스택</strong></summary>
+  <br />
 
 <table>
   <tr>
@@ -47,9 +64,9 @@ public final class HongJuHan implements Developer {
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/languages-dark.svg" />
-        <img height="38" alt="Java, TypeScript, JavaScript, Python, Dart" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/languages-light.svg" />
+        <img height="31" alt="Java, TypeScript, JavaScript, Python, Dart" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/languages-light.svg" />
       </picture>
-      <br /><sub>Java · TypeScript · JavaScript · Python · Dart</sub>
+      <br />Java · TypeScript · JavaScript · Python · Dart
     </td>
   </tr>
   <tr>
@@ -57,9 +74,9 @@ public final class HongJuHan implements Developer {
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/backend-dark.svg" />
-        <img height="38" alt="Spring Boot, Spring Security, MySQL, PostgreSQL, Redis, Supabase" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/backend-light.svg" />
+        <img height="31" alt="Spring Boot, Spring Security, MySQL, PostgreSQL, Redis, Supabase" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/backend-light.svg" />
       </picture>
-      <br /><sub>Spring Boot · Spring Security · MySQL · PostgreSQL · Redis · Supabase</sub>
+      <br />Spring Boot · Spring Security · MySQL · PostgreSQL · Redis · Supabase
     </td>
   </tr>
   <tr>
@@ -67,9 +84,9 @@ public final class HongJuHan implements Developer {
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/frontend-dark.svg" />
-        <img height="38" alt="React, Next.js, Vite, Tailwind CSS, Three.js, Flutter" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/frontend-light.svg" />
+        <img height="31" alt="React, Next.js, Vite, Tailwind CSS, Three.js, Flutter" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/frontend-light.svg" />
       </picture>
-      <br /><sub>React · Next.js · Vite · Tailwind CSS · Three.js · Flutter</sub>
+      <br />React · Next.js · Vite · Tailwind CSS · Three.js · Flutter
     </td>
   </tr>
   <tr>
@@ -77,9 +94,9 @@ public final class HongJuHan implements Developer {
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/infra-dark.svg" />
-        <img height="38" alt="AWS, Docker, Nginx, Vercel" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/infra-light.svg" />
+        <img height="31" alt="AWS, Docker, Nginx, Vercel" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/infra-light.svg" />
       </picture>
-      <br /><sub>AWS · Docker · Nginx · Vercel</sub>
+      <br />AWS · Docker · Nginx · Vercel
     </td>
   </tr>
   <tr>
@@ -87,78 +104,32 @@ public final class HongJuHan implements Developer {
     <td>
       <picture>
         <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/ai-dark.svg" />
-        <img height="38" alt="LangChain, Selenium" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/ai-light.svg" />
+        <img height="31" alt="LangChain, Selenium" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/main/assets/stack/ai-light.svg" />
       </picture>
-      <br /><sub>LangChain · Selenium</sub>
+      <br />LangChain · Selenium
     </td>
   </tr>
 </table>
-
-<br />
-
-### Featured Projects
-
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/JuanHubb/CrewSo">CrewSo</a></b><br />
-      <sub>Flutter · Flame · Riverpod</sub>
-      <p>A crew-based gamified fitness app. MET-scored workouts turn into points and building materials that your crew uses to explore an island map together.</p>
-      <sub><a href="https://github.com/JuanHubb/CrewSo">Code</a></sub>
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/JuanHubb/CrewSom">CrewSom</a></b><br />
-      <sub>Three.js · GSAP · Vanilla JS</sub>
-      <p>The WebGL edition of CrewSo for the browser — a low-poly 3D island where workouts fuel a bridge-building voyage across an archipelago.</p>
-      <sub><a href="https://crew-som.vercel.app">Live ↗</a> · <a href="https://github.com/JuanHubb/CrewSom">Code</a></sub>
-    </td>
-    <td width="33%" valign="top">
-      <b><a href="https://github.com/JuanHubb/MovieBOGGA">MovieBOGGA</a></b><br />
-      <sub>React · Vite · styled-components</sub>
-      <p>A movie discovery web app with search, rankings, detail pages and user reviews.</p>
-      <sub><a href="https://movie-bogga.vercel.app">Live ↗</a> · <a href="https://github.com/JuanHubb/MovieBOGGA">Code</a></sub>
-    </td>
-  </tr>
-</table>
-
-<details>
-  <summary><b>Archive</b> <sub>— study &amp; coursework</sub></summary>
-  <br />
-
-| Repository | Note | Stack |
-| :-- | :-- | :-- |
-| [BurgerKing-Kiosk](https://github.com/JuanHubb/BurgerKing-Kiosk) | LIKELION 12th Backend Track — midterm project | Java |
-| [java-gpacalc](https://github.com/JuanHubb/java-gpacalc) | LIKELION 12th Backend Track — pre-course assignment | Java |
-| [Image-Crawler](https://github.com/JuanHubb/Image-Crawler) | Added duplicate-image detection &amp; removal (v2.1) | Python · Jupyter |
 
 </details>
 
-<br />
+<details>
+  <summary><strong>학습 기록과 실험</strong></summary>
 
-### GitHub Analytics
+| 저장소 | 작업 내용 |
+| :-- | :-- |
+| [DO-ST](https://github.com/JuanHubb/DO-ST) | Flutter 크로스플랫폼 앱 초기 설정 |
+| [BurgerKing-Kiosk](https://github.com/JuanHubb/BurgerKing-Kiosk) | 멋쟁이사자처럼 12기 백엔드 중간 과제 · Java |
+| [java-gpacalc](https://github.com/JuanHubb/java-gpacalc) | 멋쟁이사자처럼 12기 학점 계산기 사전 과제 · Java |
+| [Image-Crawler](https://github.com/JuanHubb/Image-Crawler) | 중복 이미지 탐지 및 제거 기능 추가 · Python |
 
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=JuanHubb&show_icons=true&hide=stars&hide_rank=true&show=prs_merged&custom_title=GitHub%20Activity&card_width=420&bg_color=00000000&title_color=A78BFA&text_color=C9D1D9&icon_color=A78BFA&border_color=30363D&border_radius=10" />
-    <img height="150" alt="GitHub activity" src="https://github-readme-stats.vercel.app/api?username=JuanHubb&show_icons=true&hide=stars&hide_rank=true&show=prs_merged&custom_title=GitHub%20Activity&card_width=420&bg_color=00000000&title_color=7C3AED&text_color=24292F&icon_color=7C3AED&border_color=D0D7DE&border_radius=10" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=JuanHubb&background=00000000&border=30363D&stroke=30363D&ring=A78BFA&fire=A78BFA&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=A78BFA&sideLabels=8B949E&dates=8B949E&border_radius=10" />
-    <img height="150" alt="GitHub streak" src="https://streak-stats.demolab.com?user=JuanHubb&background=00000000&border=D0D7DE&stroke=D0D7DE&ring=7C3AED&fire=7C3AED&currStreakNum=24292F&sideNums=24292F&currStreakLabel=7C3AED&sideLabels=57606A&dates=57606A&border_radius=10" />
-  </picture>
-</p>
+</details>
+
+## GitHub 활동
 
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/JuanHubb/JuanHubb/output/snake-dark.svg" />
     <img width="100%" alt="Contribution snake" src="https://raw.githubusercontent.com/JuanHubb/JuanHubb/output/snake-light.svg" />
   </picture>
-</p>
-
-<!-- ───────────────────────────── Footer ───────────────────────────── -->
-<br />
-<p align="center">
-  <img width="100%" height="3" alt="" src="https://capsule-render.vercel.app/api?type=rect&color=0:1E1B4B,55:4C1D95,100:7C3AED&height=3&section=footer" />
-  <br />
-  <sub>Thanks for stopping by.</sub>
 </p>
